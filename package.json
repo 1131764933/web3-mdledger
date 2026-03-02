@@ -1,0 +1,31 @@
+{
+  "name": "web3-mdledger",
+  "version": "1.0.0",
+  "description": "MDLedger 项目旨在创建一个基于区块链的去中心化行为记录和成就展示平台。该平台借鉴了“功过格”的概念，允许用户通过智能合约记录和管理他们的行为表现。用户的行为将被记录在区块链上，确保数据的透明性和不可篡改性。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1131764933/web3-mdledger.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/1131764933/web3-mdledger/issues"
+  },
+  "homepage": "https://github.com/1131764933/web3-mdledger#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "@openzeppelin/contracts": "^5.6.1",
+    "hardhat": "^2.28.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
