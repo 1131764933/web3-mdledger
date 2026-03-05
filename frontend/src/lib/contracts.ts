@@ -1,17 +1,71 @@
 export const MDLCOIN_ABI = [
-  "function balanceOf(address account) view returns (uint256)",
-  "function decimals() view returns (uint8)",
-  "function symbol() view returns (string)",
+  {
+    "type": "function",
+    "name": "balanceOf",
+    "inputs": [{ "name": "account", "type": "address" }],
+    "outputs": [{ "name": "", "type": "uint256" }],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "decimals",
+    "inputs": [],
+    "outputs": [{ "name": "", "type": "uint8" }],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "symbol",
+    "inputs": [],
+    "outputs": [{ "name": "", "type": "string" }],
+    "stateMutability": "view"
+  }
 ] as const
 
 export const MDLEDGER_ABI = [
-  "function recordBehavior(string description, int256 meritValue, int256 demeritValue)",
-  "function getSummary(address user) view returns (int256 totalMerits, int256 totalDemerits, uint256 recordCount)",
-  "function getRecords(address user) view returns (tuple(string description, int256 meritValue, int256 demeritValue, uint256 timestamp)[])",
+  {
+    "type": "function",
+    "name": "recordBehavior",
+    "inputs": [
+      { "name": "description", "type": "string" },
+      { "name": "meritValue", "type": "int256" },
+      { "name": "demeritValue", "type": "int256" }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "type": "function",
+    "name": "getSummary",
+    "inputs": [{ "name": "user", "type": "address" }],
+    "outputs": [
+      { "name": "totalMerits", "type": "int256" },
+      { "name": "totalDemerits", "type": "int256" },
+      { "name": "recordCount", "type": "uint256" }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "getRecords",
+    "inputs": [{ "name": "user", "type": "address" }],
+    "outputs": [
+      {
+        "components": [
+          { "name": "description", "type": "string" },
+          { "name": "meritValue", "type": "int256" },
+          { "name": "demeritValue", "type": "int256" },
+          { "name": "timestamp", "type": "uint256" }
+        ],
+        "name": "",
+        "type": "tuple[]"
+      }
+    ],
+    "stateMutability": "view"
+  }
 ] as const
 
-// Replace with deployed addresses after deployment
 export const CONTRACT_ADDRESSES = {
-  MDLCoin: '0x0000000000000000000000000000000000000000',
-  MDLedgerV2: '0x0000000000000000000000000000000000000000',
+  MDLCoin: '0x5FbDB2315678afecb367f032d93F642f64180aa3',
+  MDLedgerV2: '0x5FbDB2315678afecb367f032d93F642f64180aa3',
 } as const
